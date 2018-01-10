@@ -2,6 +2,7 @@ Welcome to the WordClock wiki!
 
 Autostart der WordClock beim Starten des Raspberry-Pi -> https://www.megaleecher.net/LXDE_AutoLaunch
 ODER:
+
 ONE)
 1) from UI menu
 choice "Preferences" and "Main Menu Editor"
