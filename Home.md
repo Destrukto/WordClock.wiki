@@ -2,8 +2,9 @@ Welcome to the WordClock wiki!
 
 Autostart der WordClock beim Starten des Raspberry-Pi -> https://www.megaleecher.net/LXDE_AutoLaunch
 ODER:
+
 sudo apt install lxsession-default-apps
-ONE)
+
 1) from UI menu
 choice "Preferences" and "Main Menu Editor"
 
@@ -13,7 +14,6 @@ end ENABLE "Default applications for LXSession" on right side
 
 3) Now you can see "Default applications for LXSession" item in UI Main menu!!
 
-TWO)
 4) Finally launch "Default applications for LXSession" item in UI Main menu
 
 5) In LXSessionconfiguration window...
